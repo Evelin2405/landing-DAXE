@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acerca de Nosotros - CaféTech</title>
+    <!-- Importación de las fuentes seleccionadas desde Google Fonts -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg: #2B0F14;
+            --bg-soft: #3D161D;
+            --bg-card: #451A22;
+            --cream: #F6E9DC;
+            --cream-dim: #D9C4B4;
+            --gold: #C9A15A;
+            --raspberry: #E85C5C;
+            --pistachio: #9CAF88;
+
+            --font-display: "Fraunces", serif;
+            --font-body: "Sora", sans-serif;
+
+            --radius: 18px;
+            --wrap: 1120px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--cream);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: var(--wrap);
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-family: var(--font-display);
+            font-size: 2.8rem;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+
+        .btn-regresar {
+            display: inline-block;
+            color: var(--cream-dim);
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            transition: color 0.3s;
+        }
+
+        .btn-regresar:hover {
+            color: var(--raspberry);
+        }
+
+        .story-section {
+            background-color: var(--bg-soft);
+            border-radius: var(--radius);
+            padding: 40px;
+            margin-bottom: 40px;
+            border: 1px solid rgba(201, 161, 90, 0.1);
+        }
+
+        .story-section h2 {
+            font-family: var(--font-display);
+            color: var(--gold);
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .story-section p {
+            color: var(--cream-dim);
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
+        .grid-mvv {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            border-radius: var(--radius);
+            padding: 30px;
+            border-top: 4px solid var(--gold);
+        }
+
+        .card h3 {
+            font-family: var(--font-display);
+            color: var(--gold);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: var(--cream-dim);
+            font-size: 1rem;
+        }
+
+        .highlight {
+            color: var(--raspberry);
+            font-weight: bold;
+        }
+
+        .team-highlight {
+            color: var(--pistachio);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="index.html" class="btn-regresar">← Volver al Inicio</a>
+
+        <header>
+            <h1>Nuestra Historia</h1>
+            <p>Pasión por la repostería artesanal nacida desde las aulas.</p>
+        </header>
+
+        <section class="story-section">
+            <h2>¿Quiénes Somos?</h2>
+            <p>Somos un equipo apasionado de <span class="highlight">4 estudiantes del SENA</span> —dos mujeres y dos hombres— unidos por el amor a la alta repostería y las ganas de emprender. Nuestra aventura gastronómica comenzó en los pasillos de nuestra institución, donde descubrimos que compartíamos un gran sueño: transformar ingredientes tradicionales en experiencias dulces inolvidables.</p>
+            <p>Nos especializamos en la creación y venta de <span class="highlight">toda clase de postres</span>, cuidando meticulosamente cada detalle, sabor y textura para ofrecer un producto de calidad excepcional que alegre tus mejores momentos.</p>
+        </section>
+
+        <section class="grid-mvv">
+            <div class="card">
+                <h3>Misión</h3>
+                <p>Elaborar y comercializar postres artesanales de la más alta calidad, fusionando la técnica técnica aprendida en el SENA con ingredientes selectos para deleitar el paladar de nuestra comunidad y endulzar sus celebraciones diarias.</p>
+            </div>
+
+            <div class="card">
+                <h3>Visión</h3>
+                <p>Convertirnos para el año 2030 en la repostería artesanal referente de nuestra región, destacando por la innovación constante en nuestro catálogo de postres, nuestro origen técnico y un sólido compromiso con la calidad.</p>
+            </div>
+
+            <div class="card">
+                <h3>Valores</h3>
+                <p>Trabajo en equipo, pasión por el detalle, excelencia en la calidad de insumos, constante innovación dulce y un profundo orgullo por nuestra identidad <span class="team-highlight">SENA</span>.</p>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
