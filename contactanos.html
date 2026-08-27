@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Nosotros | Nuestro Equipo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --bg: #2B0F14;
+      --bg-soft: #3D161D;
+      --bg-card: #451A22;
+      --cream: #F6E9DC;
+      --cream-dim: #D9C4B4;
+      --gold: #C9A15A;
+      --raspberry: #E85C5C;
+      --pistachio: #9CAF88;
+
+      --font-display: "Fraunces", serif;
+      --font-body: "Sora", sans-serif;
+
+      --radius: 18px;
+      --wrap: 1120px;
+    }
+
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--cream);
+      line-height: 1.7;
+    }
+
+
+    header {
+      background: var(--bg-soft);
+      text-align: center;
+      padding: 80px 20px;
+      border-bottom: 1px solid rgba(201, 161, 90, 0.3);
+    }
+
+
+    header span {
+      color: var(--gold);
+      font-size: 0.9rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+
+    header h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      margin: 15px 0;
+      color: var(--cream);
+    }
+
+
+    header p {
+      max-width: 700px;
+      margin: auto;
+      color: var(--cream-dim);
+    }
+
+
+    main {
+      max-width: var(--wrap);
+      margin: auto;
+      padding: 70px 20px;
+    }
+
+
+    .introduccion {
+      max-width: 750px;
+      margin: 0 auto 60px;
+      text-align: center;
+    }
+
+
+    .introduccion h2 {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+
+
+    .introduccion p {
+      color: var(--cream-dim);
+    }
+
+
+    /* EQUIPO */
+
+    .equipo {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+
+    .integrante {
+      background: var(--bg-card);
+      border: 1px solid rgba(201, 161, 90, 0.2);
+      border-radius: var(--radius);
+      padding: 35px 25px;
+      text-align: center;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+
+    .integrante:hover {
+      transform: translateY(-8px);
+      border-color: var(--gold);
+    }
+
+
+    .icono {
+      width: 75px;
+      height: 75px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: var(--bg-soft);
+      border: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+    }
+
+
+    .integrante h3 {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: var(--cream);
+    }
+
+
+    .rol {
+      color: var(--raspberry);
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+
+    .integrante p {
+      color: var(--cream-dim);
+      font-size: 0.9rem;
+    }
+
+
+    /* CONTACTO */
+
+    .contacto {
+      margin-top: 80px;
+      padding: 50px 30px;
+      background: var(--bg-soft);
+      border: 1px solid rgba(201, 161, 90, 0.25);
+      border-radius: var(--radius);
+      text-align: center;
+    }
+
+
+    .contacto h2 {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      color: var(--gold);
+      margin-bottom: 15px;
+    }
+
+
+    .contacto-intro {
+      color: var(--cream-dim);
+      margin-bottom: 35px;
+    }
+
+
+    .datos-contacto {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+
+    .dato {
+      background: var(--bg-card);
+      padding: 25px 15px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(201, 161, 90, 0.15);
+      transition: 0.3s ease;
+    }
+
+
+    .dato:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+    }
+
+
+    .dato .icono-contacto {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+
+    .dato h3 {
+      color: var(--cream);
+      margin-bottom: 8px;
+    }
+
+
+    .dato a {
+      color: var(--cream-dim);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+
+    .dato a:hover {
+      color: var(--gold);
+    }
+
+
+    /* REDES SOCIALES */
+
+    .redes {
+      margin-top: 35px;
+    }
+
+
+    .redes h3 {
+      font-family: var(--font-display);
+      color: var(--cream);
+      margin-bottom: 20px;
+      font-size: 1.5rem;
+    }
+
+
+    .redes a {
+      display: inline-block;
+      margin: 5px;
+      padding: 10px 18px;
+      border: 1px solid var(--gold);
+      border-radius: 25px;
+      color: var(--cream);
+      text-decoration: none;
+      transition: 0.3s ease;
+    }
+
+
+    .redes a:hover {
+      background: var(--gold);
+      color: var(--bg);
+    }
+
+
+    /* BOTÓN VOLVER */
+
+    .volver {
+      display: block;
+      width: fit-content;
+      margin: 60px auto 0;
+      padding: 14px 28px;
+      border: 1px solid var(--gold);
+      border-radius: 30px;
+      color: var(--cream);
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+
+    .volver:hover {
+      background: var(--gold);
+      color: var(--bg);
+    }
+
+
+    /* FOOTER */
+
+    footer {
+      background: var(--bg-soft);
+      text-align: center;
+      padding: 30px 20px;
+      color: var(--cream-dim);
+      border-top: 1px solid rgba(201, 161, 90, 0.2);
+    }
+
+
+    footer strong {
+      color: var(--gold);
+    }
+
+
+    /* RESPONSIVE */
+
+    @media (max-width: 800px) {
+
+      .equipo {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+        margin: auto;
+      }
+
+      .datos-contacto {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        padding: 60px 20px;
+      }
+
+      main {
+        padding: 50px 20px;
+      }
+
+    }
+
+  </style>
+</head>
+
+
+<body>
+
+
+  <header>
+
+    <span>Nuestro equipo</span>
+
+    <h1>Conoce quiénes somos</h1>
+
+    <p>
+      Somos un negocio de postres que se encarga de elaborar y vender
+      productos dulces como pasteles, tartas, galletas, cupcakes y
+      postres fríos o al vaso. Nuestro objetivo es ofrecer productos
+      de calidad, con una excelente presentación y sabores únicos.
+    </p>
+
+  </header>
+
+
+  <main>
+
+
+    <section class="introduccion">
+
+      <h2>Conoce a nuestro equipo</h2>
+
+      <p>
+        Contamos con un equipo de cinco trabajadores que aportan
+        diferentes conocimientos, habilidades y experiencias para
+        alcanzar nuestros objetivos.
+      </p>
+
+    </section>
+
+
+    <!-- EQUIPO -->
+
+    <section class="equipo">
+
+
+      <article class="integrante">
+
+        <div class="icono">👩‍💻</div>
+
+        <h3>Ximena Acevedo Perez</h3>
+
+        <p class="rol">
+          Personal de Atención al Cliente
+        </p>
+
+        <p>
+          Es la encargada de recibir a los clientes, tomar sus pedidos
+          y brindarles información sobre nuestros productos y servicios.
+          Además, se asegura de que los clientes tengan una experiencia
+          agradable y satisfactoria.
+        </p>
+
+      </article>
+
+
+      <article class="integrante">
+
+        <div class="icono">👨‍🍳</div>
+
+        <h3>Juan Sebastian Correa Otalvaro</h3>
+
+        <p class="rol">
+          Chef
+        </p>
+
+        <p>
+          Es el encargado de la creación de los postres y la supervisión
+          de la calidad de los productos que ofrecemos a nuestros clientes.
+        </p>
+
+      </article>
+
+
+      <article class="integrante">
+
+        <div class="icono">👩‍🍳</div>
+
+        <h3>Evelin Jhoana Perez Correa</h3>
+
+        <p class="rol">
+          Ayudante de Chef
+        </p>
+
+        <p>
+          Nos ayuda en la preparación de los postres y en la organización
+          de los ingredientes y utensilios necesarios para la elaboración
+          de los productos.
+        </p>
+
+      </article>
+
+
+      <article class="integrante">
+
+        <div class="icono">🛵</div>
+
+        <h3>Juan David Avendaño Peña</h3>
+
+        <p class="rol">
+          Domiciliario
+        </p>
+
+        <p>
+          Es el responsable de entregar los pedidos a nuestros clientes,
+          asegurando que lleguen en perfectas condiciones y a tiempo.
+        </p>
+
+      </article>
+
+
+      <article class="integrante">
+
+        <div class="icono">💰</div>
+
+        <h3>Alejandro Varela Chacon</h3>
+
+        <p class="rol">
+          Cajero
+        </p>
+
+        <p>
+          Es el encargado de gestionar las transacciones financieras
+          y de atender a los clientes en el punto de venta.
+        </p>
+
+      </article>
+
+
+    </section>
+
+
+    <!-- CONTACTO DEL NEGOCIO -->
+
+    <section class="contacto">
+
+      <h2>Contáctanos</h2>
+
+      <p class="contacto-intro">
+        ¿Quieres realizar un pedido o conocer más sobre nuestros productos?
+        Comunícate con nosotros.
+      </p>
+
+
+      <div class="datos-contacto">
+
+
+        <!-- CORREO -->
+
+        <div class="dato">
+
+          <div class="icono-contacto">📧</div>
+
+          <h3>Correos electrónicos</h3>
+          <a href="mailto:aven0606.juan@gmail.com">aven0606.juan@gmail.com</a>
+          <a href="mailto:ep5781665@gmail.com">ep5781665@gmail.com</a>
+          <a href="mailto:xa452087@gmail.com">xa452087@gmail.com</a>
+          <a href="mailto:darioalfonso125@gmail.com">darioalfonso125@gmail.com</a>
+          <a href="mailto:chaconalejandrovarela@gmail.com">chaconalejandrovarela@gmail.com</a>
+        
+
+        </div>
+        
+
+
+        <!-- TELÉFONO -->
+
+        <div class="dato">
+
+          <div class="icono-contacto">📱</div>
+
+          <h3>Teléfono</h3>
+
+          <a href="tel:+573155744070">Ximena +57 315 574 4070</a>
+          <a href="tel:+57 323 5157872">Evelin+57 323 5157872</a>
+          <a href="tel:+57 313 7509242">Juan +57 313 7509242</a>
+          <a href="tel:+57 312 2606145">Sebastian +57 312 2606145</a>
+          <a href="tel:+57 301 1699458">Alejandro +57 301 1699458</a>
+
+        </div>
+
+
+        <!-- UBICACIÓN -->
+
+        <div class="dato">
+
+          <div class="icono-contacto">📍</div>
+
+          <h3>Ubicación</h3>
+
+          <p>
+            Colombia
+          </p>
+
+        </div>
+
+
+      </div>
+
+
+      <!-- REDES SOCIALES -->
+
+      <div class="redes">
+
+        <h3>Encuéntranos en redes sociales</h3>
+
+        <a href="#" target="_blank">
+          📸 Instagram
+        </a>
+
+        <a href="#" target="_blank">
+          📘 Facebook
+        </a>
+
+        <a href="#" target="_blank">
+          🎵 TikTok
+        </a>
+
+      </div>
+
+
+    </section>
+
+
+    <!-- VOLVER -->
+
+    <a href="index.html" class="volver">
+      ← Volver al inicio
+    </a>
+
+
+  </main>
+
+
+  <footer>
+
+    <p>
+      Proyecto realizado por nuestro equipo ·
+      <strong>2026</strong>
+    </p>
+
+  </footer>
+
+
+</body>
+</html>
+
+
