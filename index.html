@@ -13,8 +13,534 @@
 
   <!-- INTEGRANTE 1: completa esta seccion de Inicio -->
   <section id="inicio">
-    <h1>TODO: Nombre del negocio ficticio</h1>
-    <p>TODO: Frase llamativa (eslogan)</p>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inicio | Dulce Momento</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+            --bg: #2B0F14;
+            --bg-soft: #3D161D;
+            --bg-card: #451A22;
+            --cream: #F6E9DC;
+            --cream-dim: #D9C4B4;
+            --gold: #C9A15A;
+            --raspberry: #E85C5C;
+            --pistachio: #9CAF88;
+
+            --font-display: "Fraunces", serif;
+            --font-body: "Sora", sans-serif;
+
+            --radius: 18px;
+            --wrap: 1120px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--bg);
+            color: var(--cream);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: var(--wrap);
+            margin: auto;
+        }
+
+        /* NAV */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(43,15,20,.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(201,161,90,.18);
+        }
+
+        nav {
+            height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 1.5rem;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--cream-dim);
+            font-weight: 600;
+            font-size: .9rem;
+        }
+
+        .nav-links a:hover,
+        .nav-links .active {
+            color: var(--gold);
+        }
+
+        /* HERO */
+
+        .hero {
+            padding: 100px 0;
+            background:
+                radial-gradient(circle at 80% 30%, rgba(201,161,90,.08), transparent 30%),
+                var(--bg);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .tag {
+            color: var(--gold);
+            font-size: .75rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-family: var(--font-display);
+            font-size: clamp(3rem, 6vw, 5.2rem);
+            line-height: 1;
+            margin: 18px 0;
+        }
+
+        h1 span {
+            color: var(--gold);
+        }
+
+        .hero p {
+            color: var(--cream-dim);
+            line-height: 1.8;
+            max-width: 570px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            background: var(--gold);
+            color: var(--bg);
+            padding: 14px 25px;
+            border-radius: 40px;
+            font-weight: 700;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            background: var(--cream);
+        }
+
+        .hero-image {
+            height: 450px;
+            border-radius: 30px;
+            overflow: hidden;
+            border: 1px solid rgba(201,161,90,.2);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* NOSOTROS */
+
+        .about {
+            background: var(--bg-soft);
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .section-title {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .section-title span {
+            color: var(--gold);
+        }
+
+        .section-text {
+            color: var(--cream-dim);
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        /* CARACTERÍSTICAS */
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .feature {
+            background: var(--bg-card);
+            padding: 35px 25px;
+            border-radius: var(--radius);
+            border: 1px solid rgba(201,161,90,.12);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .feature h3 {
+            font-family: var(--font-display);
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            color: var(--cream-dim);
+            font-size: .9rem;
+            line-height: 1.6;
+        }
+
+        /* CTA */
+
+        .cta {
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .cta-box {
+            background: var(--bg-card);
+            padding: 65px 25px;
+            border-radius: 28px;
+            border: 1px solid rgba(201,161,90,.2);
+        }
+
+        .cta h2 {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            color: var(--cream-dim);
+        }
+
+        .cta .btn {
+            background: var(--raspberry);
+            color: white;
+        }
+
+        .cta .btn:hover {
+            background: var(--gold);
+            color: var(--bg);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #1D080C;
+            text-align: center;
+            padding: 30px;
+            color: var(--cream-dim);
+            font-size: .85rem;
+        }
+
+        footer strong {
+            font-family: var(--font-display);
+            color: var(--cream);
+        }
+
+        @media (max-width: 800px) {
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-image {
+                height: 350px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            nav {
+                height: auto;
+                padding: 18px 0;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="container">
+
+            <nav>
+
+                <a href="index.html" class="logo">
+                    🍰 Dulce <span>Momento</span>
+                </a>
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a href="index.html">Inicio</a>
+                    </li>
+
+                    <li>
+                        <a href="acercaDeNosotros.html" class="active">Acerca De Nosotros</a>
+                    </li>
+
+                    <li>
+                        <a href="contactanos.html" class="active">Contacto</a>
+                    </li>
+
+                    <li>
+                        <a href="postres.html">Postres</a>
+                    </li>
+
+                    <li>
+                        <a href="servicios.html" class="active">Servicios</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="container">
+
+                <div class="hero-grid">
+
+                    <div>
+
+                        <span class="tag">
+                            BIENVENIDO A DULCE MOMENTO
+                        </span>
+
+                        <h1>
+                            Pequeños momentos,
+                            <span>grandes sabores.</span>
+                        </h1>
+
+                        <p>
+                            Somos un espacio dedicado a crear postres
+                            que convierten cualquier ocasión en un
+                            momento especial.
+                        </p>
+
+                        <a href="postres.html" class="btn">
+                            Explorar postres →
+                        </a>
+
+                    </div>
+
+                    <div class="hero-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=85"
+                            alt="Deliciosos postres"
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="about" id="nosotros">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    ¿Por qué <span>elegirnos?</span>
+                </h2>
+
+                <p class="section-text">
+                    En Dulce Momento creemos que un buen postre
+                    no solamente debe verse bonito, también debe
+                    crear recuerdos.
+                </p>
+
+
+                <div class="features">
+
+                    <article class="feature">
+
+                        <div class="feature-icon">
+                            🍰
+                        </div>
+
+                        <h3>
+                            Hecho con dedicación
+                        </h3>
+
+                        <p>
+                            Cada preparación recibe atención
+                            especial para lograr un resultado
+                            delicioso.
+                        </p>
+
+                    </article>
+
+
+                    <article class="feature">
+
+                        <div class="feature-icon">
+                            ✨
+                        </div>
+
+                        <h3>
+                            Ingredientes seleccionados
+                        </h3>
+
+                        <p>
+                            Elegimos ingredientes pensando en
+                            ofrecer una experiencia de calidad.
+                        </p>
+
+                    </article>
+
+
+                    <article class="feature">
+
+                        <div class="feature-icon">
+                            💝
+                        </div>
+
+                        <h3>
+                            Momentos especiales
+                        </h3>
+
+                        <p>
+                            Queremos que cada postre sea parte
+                            de una experiencia que recuerdes.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="cta">
+
+            <div class="container">
+
+                <div class="cta-box">
+
+                    <h2>
+                        ¿Listo para darte un gusto?
+                    </h2>
+
+                    <p>
+                        Descubre nuestra selección de postres.
+                    </p>
+
+                    <a href="postres.html" class="btn">
+                        Ver catálogo 🍓
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <strong>🍰 Dulce Momento</strong>
+
+        <p>
+            © 2026 Dulce Momento · Postres preparados con amor.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
+
+
   </section>
 
   <!-- INTEGRANTE 2: completa esta seccion de Servicios -->
